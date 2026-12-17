@@ -1,0 +1,833 @@
+{
+ "$schema": "./kit/cliente.schema.json",
+ "id": "el-antojo",
+ "nombre": "El Antojo",
+ "pais": "AR",
+ "idioma": "es",
+ "modo": "demo",
+ "whatsapp": "5491166083174",
+ "instagram": "el_antojook",
+ "prefijoPedido": "EA",
+ "supabase": {
+  "url": "",
+  "anonKey": ""
+ },
+ "marca": {
+  "logo": "img/logo.png",
+  "logoPanel": "img/logo-claro.png",
+  "logoClaro": "img/logo-claro.png",
+  "isotipo": "img/isotipo.png",
+  "favicon": "img/isotipo.png",
+  "colores": {
+   "fondo": "#F3ECDF",
+   "superficie": "#FFFBF4",
+   "texto": "#1B1A18",
+   "primario": "#A91F27",
+   "sobrePrimario": "#FFFBF4",
+   "acento": "#E2382B",
+   "borde": "#D8CCB4",
+   "suave": "#6B6459",
+   "ok": "#2F7A33"
+  },
+  "fuentes": {
+   "titulos": "Anton, Impact, sans-serif",
+   "texto": "Archivo, system-ui, sans-serif",
+   "googleFonts": "",
+   "css": "css/fuentes.css"
+  },
+  "estilo": {
+   "forma": "pildora",
+   "sombra": "suave",
+   "borde": "2px",
+   "mayusculas": false
+  }
+ },
+ "modulos": {
+  "carta": true,
+  "carrito": true,
+  "reservas": true,
+  "admin": true
+ },
+ "horarios": {
+  "lun": [
+   [
+    "19:30",
+    "23:30"
+   ]
+  ],
+  "mar": [
+   [
+    "19:30",
+    "23:30"
+   ]
+  ],
+  "mie": [
+   [
+    "19:30",
+    "23:30"
+   ]
+  ],
+  "jue": [
+   [
+    "19:30",
+    "23:30"
+   ]
+  ],
+  "vie": [
+   [
+    "19:30",
+    "23:30"
+   ]
+  ],
+  "sab": [
+   [
+    "12:00",
+    "15:30"
+   ],
+   [
+    "19:30",
+    "23:30"
+   ]
+  ],
+  "dom": [
+   [
+    "12:00",
+    "15:30"
+   ],
+   [
+    "19:30",
+    "23:30"
+   ]
+  ]
+ },
+ "sucursales": [
+  {
+   "id": "vdp",
+   "nombre": "Villa del Parque",
+   "direccion": "Tinogasta 3174",
+   "barrio": "Villa del Parque",
+   "whatsapp": "5491166083174",
+   "horarios": {
+    "lun": [
+     [
+      "19:30",
+      "23:30"
+     ]
+    ],
+    "mar": [
+     [
+      "19:30",
+      "23:30"
+     ]
+    ],
+    "mie": [
+     [
+      "19:30",
+      "23:30"
+     ]
+    ],
+    "jue": [
+     [
+      "19:30",
+      "23:30"
+     ]
+    ],
+    "vie": [
+     [
+      "19:30",
+      "23:30"
+     ]
+    ],
+    "sab": [
+     [
+      "12:00",
+      "15:30"
+     ],
+     [
+      "19:30",
+      "23:30"
+     ]
+    ],
+    "dom": [
+     [
+      "12:00",
+      "15:30"
+     ],
+     [
+      "19:30",
+      "23:30"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "nunez",
+   "nombre": "Núñez",
+   "direccion": "Manuel Ugarte 1699",
+   "barrio": "Núñez",
+   "whatsapp": "5491135205591",
+   "horarios": {
+    "lun": [
+     [
+      "12:00",
+      "15:30"
+     ],
+     [
+      "19:30",
+      "23:30"
+     ]
+    ],
+    "mar": [
+     [
+      "12:00",
+      "15:30"
+     ],
+     [
+      "19:30",
+      "23:30"
+     ]
+    ],
+    "mie": [
+     [
+      "12:00",
+      "15:30"
+     ],
+     [
+      "19:30",
+      "23:30"
+     ]
+    ],
+    "jue": [
+     [
+      "12:00",
+      "15:30"
+     ],
+     [
+      "19:30",
+      "23:30"
+     ]
+    ],
+    "vie": [
+     [
+      "12:00",
+      "15:30"
+     ],
+     [
+      "19:30",
+      "23:30"
+     ]
+    ],
+    "sab": [
+     [
+      "12:00",
+      "15:30"
+     ],
+     [
+      "19:30",
+      "23:30"
+     ]
+    ],
+    "dom": [
+     [
+      "12:00",
+      "15:30"
+     ],
+     [
+      "19:30",
+      "23:30"
+     ]
+    ]
+   }
+  }
+ ],
+ "reservas": {
+  "intervaloMin": 30,
+  "duracionMin": 90,
+  "capacidad": 90,
+  "maxPersonas": 20,
+  "anticipacionMin": 60,
+  "diasAdelante": 30,
+  "ultimoTurnoMin": 45,
+  "cerrados": [],
+  "extras": [
+   {
+    "id": "cumple",
+    "label": "Es un cumpleaños (con 6 adultos o más, el cumpleañero no paga)"
+   },
+   {
+    "id": "mila-personalizada",
+    "label": "Quiero una mila personalizada"
+   }
+  ]
+ },
+ "pedidos": {
+  "salidas": [
+   "whatsapp",
+   "mercadopago"
+  ],
+  "tipos": [
+   "retiro"
+  ],
+  "envio": 0,
+  "minimo": 0,
+  "sinPrecio": "a_confirmar"
+ },
+ "pagos": {
+  "mercadopago": {
+   "endpoint": "https://kit-demos-amf.vercel.app/api/mp-preference",
+   "modo": "sandbox"
+  }
+ },
+ "carta": {
+  "categorias": [
+   {
+    "id": "milas",
+    "nombre": "Milanesas XL"
+   },
+   {
+    "id": "entradas",
+    "nombre": "Para picar"
+   },
+   {
+    "id": "provoletas",
+    "nombre": "Provoletas y tortillas"
+   },
+   {
+    "id": "cocina",
+    "nombre": "Nuestra cocina"
+   },
+   {
+    "id": "pastas",
+    "nombre": "Pastas caseras"
+   },
+   {
+    "id": "salsas",
+    "nombre": "Salsas especiales"
+   },
+   {
+    "id": "bebidas",
+    "nombre": "Aguas y gaseosas"
+   },
+   {
+    "id": "barra",
+    "nombre": "Cervezas y vinos"
+   },
+   {
+    "id": "personalizada",
+    "nombre": "Milas personalizadas"
+   }
+  ],
+  "productos": [
+   {
+    "id": "especial",
+    "categoria": "milas",
+    "nombre": "Especial",
+    "descripcion": "Salsa barbacoa, cheddar, panceta y huevo frito. XL para compartir, con papas fritas.",
+    "precio": null,
+    "foto": "img/milas/especial.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "de-la-casa",
+    "categoria": "milas",
+    "nombre": "De la Casa",
+    "descripcion": "Jamón, mozzarella, rodajas de tomate, cebolla caramelizada y panceta. XL para compartir, con papas fritas.",
+    "precio": null,
+    "foto": "img/milas/de-la-casa.webp",
+    "etiquetas": [
+     "casa"
+    ]
+   },
+   {
+    "id": "americana",
+    "categoria": "milas",
+    "nombre": "Americana",
+    "descripcion": "Mozzarella, panceta y huevo frito. XL para compartir, con papas fritas.",
+    "precio": null,
+    "foto": "img/milas/americana.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "portena",
+    "categoria": "milas",
+    "nombre": "La Porteña",
+    "descripcion": "Mozzarella, salsa de tomate, aceitunas negras, cebolla caramelizada, pimientos, tomates cubeteados y ajo. XL para compartir, con papas fritas.",
+    "precio": null,
+    "foto": "img/milas/portena.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "calabresa",
+    "categoria": "milas",
+    "nombre": "Calabresa",
+    "descripcion": "Mozzarella, longaniza y pimientos. XL para compartir, con papas fritas.",
+    "precio": null,
+    "foto": "img/milas/calabresa.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "picantojo",
+    "categoria": "milas",
+    "nombre": "Picantojo",
+    "descripcion": "Jamón, mozzarella, salsa de tomate, picante, arvejas y huevo frito. XL para compartir, con papas fritas.",
+    "precio": null,
+    "foto": "img/milas/picantojo.webp",
+    "etiquetas": [
+     "picante"
+    ]
+   },
+   {
+    "id": "napolitana",
+    "categoria": "milas",
+    "nombre": "Napolitana",
+    "descripcion": "Jamón, mozzarella, salsa de tomate casera y orégano. XL para compartir, con papas fritas.",
+    "precio": null,
+    "foto": "img/milas/napolitana.webp",
+    "etiquetas": [
+     "casa"
+    ]
+   },
+   {
+    "id": "roquefort",
+    "categoria": "milas",
+    "nombre": "Roquefort y panceta",
+    "descripcion": "Mozzarella, roquefort, panceta y huevo frito. XL para compartir, con papas fritas.",
+    "precio": null,
+    "foto": "img/milas/roquefort.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "fugazzeta",
+    "categoria": "milas",
+    "nombre": "Fugazzeta",
+    "descripcion": "Doble mozzarella, cebolla y orégano. XL para compartir, con papas fritas.",
+    "precio": null,
+    "foto": "img/milas/fugazzeta.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "antojo",
+    "categoria": "milas",
+    "nombre": "Antojo",
+    "descripcion": "Mozzarella, crema de choclo y rodajas de huevo duro gratinadas con parmesano. XL para compartir, con papas fritas.",
+    "precio": null,
+    "foto": "img/milas/antojo.webp",
+    "etiquetas": [
+     "casa"
+    ]
+   },
+   {
+    "id": "pizzaiola",
+    "categoria": "milas",
+    "nombre": "Pizzaiola",
+    "descripcion": "Mozzarella, rodajas de tomate y ajo. XL para compartir, con papas fritas.",
+    "precio": null,
+    "foto": "img/milas/pizzaiola.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "cinco-quesos",
+    "categoria": "milas",
+    "nombre": "Salsa 5 Quesos",
+    "descripcion": "Provolone, cheddar, mozzarella, roquefort y parmesano. XL para compartir, con papas fritas.",
+    "precio": null,
+    "foto": "img/milas/cinco-quesos.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "mila-personalizada",
+    "categoria": "personalizada",
+    "nombre": "Mila personalizada",
+    "descripcion": "Con tu nombre, un número, un escudo o una cara. Se encarga con un día de anticipación.",
+    "precio": null,
+    "etiquetas": [
+     "casa"
+    ]
+   },
+   {
+    "id": "rabas",
+    "categoria": "entradas",
+    "nombre": "Rabas a la romana",
+    "descripcion": "",
+    "precio": 25000,
+    "foto": "img/rabas.webp"
+   },
+   {
+    "id": "bastones",
+    "categoria": "entradas",
+    "nombre": "Bastones de muzzarella a la italiana",
+    "descripcion": "Fileto, albahaca, lluvia de parmesano y oliva.",
+    "precio": 18000
+   },
+   {
+    "id": "tortilla-papas",
+    "categoria": "provoletas",
+    "nombre": "Tortilla de papas y cebollas",
+    "descripcion": "",
+    "precio": 17000
+   },
+   {
+    "id": "tortilla-espanola",
+    "categoria": "provoletas",
+    "nombre": "Tortilla española",
+    "descripcion": "Cebolla, morrón y chorizo colorado.",
+    "precio": 18000
+   },
+   {
+    "id": "papas-cheddar",
+    "categoria": "entradas",
+    "nombre": "Papas fritas con cheddar, panceta y verdeo",
+    "descripcion": "",
+    "precio": 18000
+   },
+   {
+    "id": "provoleta",
+    "categoria": "provoletas",
+    "nombre": "Provoleta",
+    "descripcion": "",
+    "precio": 16000
+   },
+   {
+    "id": "provoleta-casa",
+    "categoria": "provoletas",
+    "nombre": "Provoleta de la casa",
+    "descripcion": "Con jamón, rodaja de tomate, cebolla caramelizada y morrones.",
+    "precio": 18000
+   },
+   {
+    "id": "provoleta-especial",
+    "categoria": "provoletas",
+    "nombre": "Provoleta especial",
+    "descripcion": "Con rúcula.",
+    "precio": 18000
+   },
+   {
+    "id": "empanada",
+    "categoria": "entradas",
+    "nombre": "Empanada de carne cortada a cuchillo",
+    "descripcion": "",
+    "precio": 4500
+   },
+   {
+    "id": "sopa-paraguaya",
+    "categoria": "provoletas",
+    "nombre": "Sopa paraguaya a la paila",
+    "descripcion": "Harina de maíz, manteca, huevo, cebolla, queso y leche. En sartén.",
+    "precio": 15000
+   },
+   {
+    "id": "lomo-pimienta",
+    "categoria": "cocina",
+    "nombre": "Lomo a la pimienta con papas a la crema",
+    "descripcion": "",
+    "precio": 39000
+   },
+   {
+    "id": "lomo-champignon",
+    "categoria": "cocina",
+    "nombre": "Lomo al champignon con papas fritas",
+    "descripcion": "Salsa demiglace, champignones y crema.",
+    "precio": 39000
+   },
+   {
+    "id": "matambre-pizza",
+    "categoria": "cocina",
+    "nombre": "Matambre vacuno a la pizza con papas fritas",
+    "descripcion": "",
+    "precio": 30000
+   },
+   {
+    "id": "matambrito-pizza",
+    "categoria": "cocina",
+    "nombre": "Matambrito de cerdo a la pizza con papas fritas",
+    "descripcion": "",
+    "precio": 30000
+   },
+   {
+    "id": "matambrito-verdeo",
+    "categoria": "cocina",
+    "nombre": "Matambrito de cerdo al verdeo con papas fritas",
+    "descripcion": "",
+    "precio": 30000
+   },
+   {
+    "id": "merluza",
+    "categoria": "cocina",
+    "nombre": "Filet de merluza a la milanesa con papas fritas",
+    "descripcion": "",
+    "precio": 20000
+   },
+   {
+    "id": "berenjena-pure",
+    "categoria": "cocina",
+    "nombre": "Milanesa de berenjena con puré de calabaza",
+    "descripcion": "",
+    "precio": 18000,
+    "etiquetas": [
+     "veggie"
+    ]
+   },
+   {
+    "id": "berenjena-queso",
+    "categoria": "cocina",
+    "nombre": "Milanesa de berenjena con queso y tomate",
+    "descripcion": "Con puré de calabaza.",
+    "precio": 20000,
+    "etiquetas": [
+     "veggie"
+    ]
+   },
+   {
+    "id": "spaghettis",
+    "categoria": "pastas",
+    "nombre": "Spaghettis italianos",
+    "descripcion": "Con fileto, pesto, salsa blanca, mixta o manteca.",
+    "precio": 15000
+   },
+   {
+    "id": "fideos-caseros",
+    "categoria": "pastas",
+    "nombre": "Fideos caseros",
+    "descripcion": "Cortados a cuchillo. Con fileto, pesto, salsa blanca, mixta o manteca.",
+    "precio": 15000
+   },
+   {
+    "id": "noquis",
+    "categoria": "pastas",
+    "nombre": "Ñoquis de papa",
+    "descripcion": "Con fileto, pesto, salsa blanca, mixta o manteca.",
+    "precio": 15000
+   },
+   {
+    "id": "ravioles",
+    "categoria": "pastas",
+    "nombre": "Ravioles",
+    "descripcion": "Verdura, pollo y ricota. Con fileto, pesto, salsa blanca, mixta o manteca.",
+    "precio": 15000
+   },
+   {
+    "id": "canelones",
+    "categoria": "pastas",
+    "nombre": "Canelones",
+    "descripcion": "Verdura, pollo y ricota. 2 unidades. Con fileto, pesto, salsa blanca, mixta o manteca.",
+    "precio": 15000
+   },
+   {
+    "id": "sorrentinos",
+    "categoria": "pastas",
+    "nombre": "Sorrentinos",
+    "descripcion": "Mozzarella y jamón. 7 unidades. Con fileto, pesto, salsa blanca, mixta o manteca.",
+    "precio": 15000
+   },
+   {
+    "id": "s-crema",
+    "categoria": "salsas",
+    "nombre": "Salsa crema",
+    "descripcion": "",
+    "precio": 8000
+   },
+   {
+    "id": "s-rosa",
+    "categoria": "salsas",
+    "nombre": "Salsa rosa",
+    "descripcion": "Fileto, cubitos de tomate y crema.",
+    "precio": 8000
+   },
+   {
+    "id": "s-bolognesa",
+    "categoria": "salsas",
+    "nombre": "Salsa bolognesa",
+    "descripcion": "",
+    "precio": 8000
+   },
+   {
+    "id": "s-4quesos",
+    "categoria": "salsas",
+    "nombre": "Salsa cuatro quesos",
+    "descripcion": "Crema, queso azul, provolone, mozzarella y parmesano.",
+    "precio": 8000
+   },
+   {
+    "id": "s-uso-nostro",
+    "categoria": "salsas",
+    "nombre": "Salsa Uso Nostro",
+    "descripcion": "Pomodoro, mozzarella, nuez y pesto.",
+    "precio": 8000
+   },
+   {
+    "id": "s-scarparo",
+    "categoria": "salsas",
+    "nombre": "Salsa Scarparo",
+    "descripcion": "Tomate, tomates secos, oliva, ajo, albahaca y verdeo.",
+    "precio": 8000
+   },
+   {
+    "id": "s-parissienne",
+    "categoria": "salsas",
+    "nombre": "Salsa Parissienne",
+    "descripcion": "Jamón, pollo, champignon, salsa blanca, pesto y nueces.",
+    "precio": 8000
+   },
+   {
+    "id": "s-caruso",
+    "categoria": "salsas",
+    "nombre": "Salsa Gran Caruso",
+    "descripcion": "Jamón, pollo, champignon, crema y crocante de pomodoro.",
+    "precio": 8000
+   },
+   {
+    "id": "s-hongos",
+    "categoria": "salsas",
+    "nombre": "Salsa de hongos frescos",
+    "descripcion": "Crema con champignon.",
+    "precio": 8000
+   },
+   {
+    "id": "agua",
+    "categoria": "bebidas",
+    "nombre": "Agua mineral 500 cc",
+    "descripcion": "Con o sin gas.",
+    "precio": 3500
+   },
+   {
+    "id": "saborizada",
+    "categoria": "bebidas",
+    "nombre": "Agua saborizada chica",
+    "descripcion": "Manzana, naranja o pomelo.",
+    "precio": 3400
+   },
+   {
+    "id": "saborizada-15",
+    "categoria": "bebidas",
+    "nombre": "Agua saborizada 1,5 L",
+    "descripcion": "Manzana, naranja o pomelo.",
+    "precio": 7000
+   },
+   {
+    "id": "gaseosa",
+    "categoria": "bebidas",
+    "nombre": "Gaseosa línea Pepsi chica",
+    "descripcion": "",
+    "precio": 3800
+   },
+   {
+    "id": "gaseosa-15",
+    "categoria": "bebidas",
+    "nombre": "Gaseosa línea Pepsi 1,5 L",
+    "descripcion": "",
+    "precio": 8000
+   },
+   {
+    "id": "quilmes-330",
+    "categoria": "barra",
+    "nombre": "Quilmes Clásica tirada 330 cc",
+    "descripcion": "",
+    "precio": 4500
+   },
+   {
+    "id": "quilmes-500",
+    "categoria": "barra",
+    "nombre": "Quilmes Clásica tirada 500 cc",
+    "descripcion": "",
+    "precio": 5500
+   },
+   {
+    "id": "stella-330",
+    "categoria": "barra",
+    "nombre": "Stella Artois tirada 330 cc",
+    "descripcion": "",
+    "precio": 7500
+   },
+   {
+    "id": "stella-500",
+    "categoria": "barra",
+    "nombre": "Stella Artois tirada 500 cc",
+    "descripcion": "",
+    "precio": 8500
+   },
+   {
+    "id": "patagonia-330",
+    "categoria": "barra",
+    "nombre": "Patagonia tirada 330 cc",
+    "descripcion": "",
+    "precio": 8000
+   },
+   {
+    "id": "patagonia-500",
+    "categoria": "barra",
+    "nombre": "Patagonia tirada 500 cc",
+    "descripcion": "",
+    "precio": 9000
+   },
+   {
+    "id": "corona",
+    "categoria": "barra",
+    "nombre": "Corona porrón 330 cc",
+    "descripcion": "",
+    "precio": 12000
+   },
+   {
+    "id": "stella-00",
+    "categoria": "barra",
+    "nombre": "Stella Artois 0.0 473 cc",
+    "descripcion": "Sin alcohol.",
+    "precio": 6000
+   },
+   {
+    "id": "corona-cero",
+    "categoria": "barra",
+    "nombre": "Corona Cero 335 cc",
+    "descripcion": "Sin alcohol.",
+    "precio": 10000
+   },
+   {
+    "id": "copa-colon",
+    "categoria": "barra",
+    "nombre": "Copa Colón",
+    "descripcion": "Blanco o malbec.",
+    "precio": 6000
+   },
+   {
+    "id": "copa-novecento",
+    "categoria": "barra",
+    "nombre": "Copa Novecento",
+    "descripcion": "Blanco o malbec.",
+    "precio": 6000
+   },
+   {
+    "id": "copa-nave",
+    "categoria": "barra",
+    "nombre": "Copa Nave Robino",
+    "descripcion": "Malbec.",
+    "precio": 6000
+   },
+   {
+    "id": "copa-antojo",
+    "categoria": "barra",
+    "nombre": "Copa Vino Antojo",
+    "descripcion": "Jugo de limón, vino tinto o blanco, naranja disecada y rodaja de limón.",
+    "precio": 8000
+   },
+   {
+    "id": "pan-campo",
+    "categoria": "entradas",
+    "nombre": "Pan de campo para llevar",
+    "descripcion": "",
+    "precio": 1500
+   }
+  ]
+ },
+ "cartaQR": {
+  "textos": {
+   "titulo": "La carta de El Antojo"
+  }
+ },
+ "textos": {
+  "tuPedido": "Tu antojo",
+  "verPedido": "Ver tu antojo",
+  "reservarMesa": "Reservá tu mesa",
+  "carritoVacio": "Todavía no pediste nada.",
+  "carritoVacioSub": "Elegí tu mila y aparece acá.",
+  "comentario": "Comentario (cumple, mila personalizada, silla para bebé…)"
+ }
+}
